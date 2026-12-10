@@ -1,5 +1,5 @@
 {% set name = "briefcase" %}
-{% set version = "0.4.7" %}
+{% set version = "0.4.8" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/briefcase-{{ version }}.tar.gz
-  sha256: a9ea1c5e7603eba82c22a51694077a6b96e3335756dee61a994ad64e091372c3
+  sha256: db4d2fb5d89180bdf5ea1f6384c5726a793d79e7c8f62d34778a0751d1be537c
 
 build:
   noarch: python
@@ -31,7 +31,7 @@ requirements:
     - xbuild >=0.4.0
     - cookiecutter >=2.6.0,<3.0
     - chardet <8.0
-    - dmgbuild >=1.6.4,<2.0  # [osx]
+    - dmgbuild >=2.0.0,<3.0  # [osx]
     - gitpython >=3.1,<4.0
     - platformdirs >=2.6,<5.0
     - psutil >=5.9,<8.0
